@@ -1,3 +1,3 @@
-# Steam Games Data Mining
+# Steam Game Genre Classification
 
-desc
+Multi-Label Classification of Game Descriptions and Reviews
