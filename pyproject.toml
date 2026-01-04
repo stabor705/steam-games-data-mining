@@ -17,6 +17,10 @@ dependencies = [
     "nltk>=3.9.2",
     "py3langid>=0.3.0",
     "scikit-learn>=1.7.2",
+    "ipywidgets>=8.1.8",
+    "demoji>=1.1.0",
+    "tensorflow>=2.20.0",
+    "keras>=3.13.0",
 ]
 
 [dependency-groups]

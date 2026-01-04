@@ -1,0 +1,701 @@
+steam_appid,genres
+1129220,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+1989760,"['Simulation', 'Strategy']"
+1871310,['Casual']
+218060,"['Action', 'Casual', 'Indie']"
+1413020,"['Action', 'Indie', 'Simulation']"
+3418570,"['Adventure', 'Casual']"
+1938010,"['Action', 'Adventure']"
+921710,['Strategy']
+2787320,"['Action', 'Adventure']"
+1170570,"['Adventure', 'Indie']"
+1079210,['Action']
+1421790,"['Adventure', 'Casual', 'Indie']"
+446020,"['Adventure', 'Indie', 'Simulation']"
+1532200,"['Indie', 'Simulation']"
+402020,['Adventure']
+1363350,"['Action', 'Adventure', 'Indie', 'RPG']"
+44340,"['Action', 'Strategy']"
+691160,"['Casual', 'Indie']"
+2923390,"['Casual', 'Indie', 'Simulation']"
+871530,"['Indie', 'Simulation', 'Strategy']"
+1379970,"['Adventure', 'Indie', 'Simulation']"
+1552550,['Action']
+2153330,['Adventure']
+1385100,"['Adventure', 'Indie', 'Simulation', 'Strategy']"
+1329500,"['Action', 'Casual', 'Indie']"
+264730,"['Action', 'Indie']"
+460810,['Action']
+1696960,"['Action', 'Adventure']"
+3385670,"['Adventure', 'Casual', 'Indie']"
+2116060,"['Casual', 'Indie', 'Strategy']"
+555510,"['Indie', 'Simulation', 'Strategy']"
+1637070,"['Adventure', 'Casual', 'Indie']"
+3061810,"['Action', 'Adventure', 'RPG']"
+412020,['Action']
+219990,"['Action', 'Adventure', 'Indie', 'RPG']"
+348360,"['Casual', 'Indie', 'Simulation']"
+1622900,"['Adventure', 'Simulation', 'Strategy']"
+1135910,"['Action', 'Adventure', 'Simulation', 'Strategy']"
+113020,"['Action', 'Adventure', 'Casual', 'Indie', 'Strategy']"
+1161590,"['Adventure', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+294140,"['Action', 'Adventure', 'Indie']"
+18500,"['Indie', 'Strategy']"
+1684930,"['Action', 'Indie']"
+221910,"['Adventure', 'Indie']"
+822760,"['Adventure', 'Casual', 'Simulation']"
+538100,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+2749770,"['Casual', 'Indie', 'Simulation']"
+1716310,"['Action', 'Adventure', 'Indie', 'RPG']"
+370460,['Action']
+445980,"['Action', 'Adventure', 'Indie']"
+648350,"['Simulation', 'Strategy']"
+1997470,"['Action', 'Adventure', 'Simulation']"
+322130,['Adventure']
+680480,['RPG']
+50130,['Action']
+220460,"['Action', 'Adventure', 'Casual', 'Indie']"
+1349030,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG', 'Strategy']"
+1098170,"['Adventure', 'Indie']"
+525680,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+314230,"['Action', 'Indie']"
+1184790,['Action']
+1491340,"['Casual', 'Indie', 'Simulation']"
+431750,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+559650,"['Action', 'Casual', 'Indie']"
+463930,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+1075190,['Strategy']
+2797340,"['Casual', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+38450,['Action']
+1444300,"['Adventure', 'Casual', 'Indie']"
+1444650,"['Action', 'Adventure', 'Indie']"
+1363740,"['Action', 'Indie', 'Strategy']"
+756800,"['Action', 'Adventure', 'Simulation']"
+323670,"['Action', 'Indie']"
+491540,['Simulation']
+589760,"['Action', 'Adventure', 'Casual', 'Indie', 'Simulation', 'Strategy']"
+436500,"['Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+1882500,"['Indie', 'RPG', 'Simulation']"
+257350,"['Adventure', 'RPG']"
+357340,"['Action', 'Adventure', 'Indie']"
+544330,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+1370140,"['Action', 'Adventure', 'Casual']"
+524850,"['Adventure', 'Indie']"
+1224700,"['Action', 'RPG']"
+599750,"['Indie', 'Simulation', 'Strategy']"
+2951630,"['Action', 'Strategy']"
+840720,['RPG']
+1205040,"['Adventure', 'Indie']"
+2669320,['Simulation']
+1858630,"['Action', 'Casual', 'RPG']"
+300820,"['Action', 'Adventure']"
+2460070,"['Casual', 'Indie']"
+315840,"['Action', 'Indie', 'RPG']"
+2755330,"['Action', 'Adventure', 'RPG', 'Simulation']"
+449300,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+1839810,"['Adventure', 'Casual', 'Indie', 'RPG', 'Strategy']"
+327220,"['Adventure', 'Indie']"
+32440,['Adventure']
+1872860,"['Casual', 'Indie', 'Simulation']"
+1342260,['Action']
+1515210,"['Adventure', 'Indie']"
+3035500,"['Indie', 'Simulation', 'Strategy']"
+1145660,"['Indie', 'Simulation']"
+1502980,['RPG']
+1565220,"['Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+1843540,"['Action', 'Adventure']"
+1434950,"['Action', 'Adventure', 'Indie', 'Strategy']"
+3070520,"['Action', 'Adventure', 'Indie']"
+1930600,"['Action', 'Casual', 'Indie', 'RPG']"
+2360210,"['Indie', 'RPG', 'Strategy']"
+601540,"['RPG', 'Strategy']"
+1088710,"['Action', 'Adventure']"
+969760,"['Action', 'Adventure', 'Casual', 'Indie']"
+1730590,['Adventure']
+518730,"['Action', 'Indie']"
+2992240,"['Adventure', 'Indie']"
+368070,['Action']
+1533050,['Indie']
+1273400,"['Casual', 'Simulation']"
+748360,['Action']
+1925320,"['Adventure', 'Casual', 'Indie']"
+1405500,"['Action', 'Indie']"
+1063420,"['Action', 'Adventure']"
+2468100,"['Indie', 'Strategy']"
+1243830,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+1455630,"['Casual', 'Simulation', 'Strategy']"
+513340,"['Adventure', 'Indie']"
+924970,['Action']
+316750,['Casual']
+290080,"['Action', 'Indie', 'RPG', 'Simulation']"
+257850,"['Action', 'Adventure', 'Indie', 'RPG']"
+70000,"['Action', 'Indie']"
+632000,"['Casual', 'Indie', 'Strategy']"
+3314060,"['Casual', 'Simulation']"
+283940,"['Adventure', 'Casual']"
+1405440,"['Adventure', 'Indie']"
+2014780,['Simulation']
+515040,"['Action', 'Casual', 'Indie', 'Simulation', 'Strategy']"
+397310,"['Action', 'Indie', 'RPG']"
+2457220,['RPG']
+270910,"['Action', 'Indie', 'Strategy']"
+379980,"['Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+277450,['Strategy']
+1919550,"['Casual', 'Indie']"
+385710,"['Action', 'Adventure', 'Indie']"
+3920,['RPG']
+1662840,"['Adventure', 'Casual']"
+1159290,"['Action', 'Indie', 'RPG']"
+1874000,"['Action', 'Adventure']"
+1954750,"['Action', 'Casual', 'Indie']"
+461730,"['Action', 'Adventure', 'Casual', 'Indie']"
+2553050,"['Indie', 'Simulation']"
+1025410,"['Action', 'Adventure', 'Indie']"
+764300,"['Action', 'Adventure', 'Indie']"
+1200770,"['Action', 'Adventure', 'Indie']"
+2081400,"['Action', 'Adventure']"
+412520,"['Casual', 'Indie', 'Strategy']"
+914800,"['Adventure', 'Casual', 'Indie']"
+696370,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+384570,"['Action', 'Adventure', 'RPG']"
+1700270,"['Action', 'Adventure', 'Indie', 'RPG']"
+677160,"['Adventure', 'Casual', 'Indie']"
+397950,"['Action', 'Indie']"
+730820,['Adventure']
+448280,"['Action', 'Casual', 'Indie', 'Simulation']"
+407560,"['Action', 'Indie', 'RPG']"
+2229850,"['Action', 'Strategy']"
+565860,"['Action', 'Adventure', 'Casual', 'Indie']"
+3193840,"['Action', 'Indie']"
+871950,"['Action', 'Adventure', 'Casual', 'Indie']"
+760060,"['RPG', 'Strategy']"
+1094520,"['Adventure', 'Indie', 'RPG', 'Strategy']"
+1864880,"['Indie', 'Simulation', 'Strategy']"
+1202130,['Strategy']
+1092040,"['Action', 'Indie']"
+1466060,"['Action', 'Adventure', 'Indie', 'RPG']"
+665360,"['Casual', 'Indie', 'RPG', 'Simulation']"
+619500,"['Adventure', 'Indie']"
+1281790,"['Action', 'Adventure', 'Casual', 'Indie']"
+1030300,"['Action', 'Adventure', 'Indie']"
+2014910,"['Casual', 'Indie', 'Simulation']"
+281450,['Strategy']
+12140,['Action']
+1299510,"['Adventure', 'RPG']"
+1980530,"['Action', 'Casual', 'Indie', 'Simulation', 'Strategy']"
+1029980,"['Action', 'Indie']"
+562350,"['Adventure', 'Casual', 'Indie']"
+1011390,['Strategy']
+244850,"['Action', 'Indie', 'Simulation', 'Strategy']"
+304410,"['Casual', 'Indie', 'Strategy']"
+1931950,"['Action', 'Casual', 'Indie', 'Simulation']"
+1174400,['Adventure']
+516480,"['Action', 'Adventure', 'Casual', 'Indie']"
+636970,"['Action', 'Simulation']"
+227160,"['Action', 'Indie', 'Simulation']"
+1291790,"['Action', 'Indie', 'Strategy']"
+606800,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+56400,['Strategy']
+1650010,['Simulation']
+525640,"['Action', 'Indie']"
+341000,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+1566690,"['Action', 'Strategy']"
+674940,"['Action', 'Casual', 'Indie']"
+2401410,"['Adventure', 'Indie', 'RPG', 'Simulation']"
+1599660,['Adventure']
+1814010,"['Adventure', 'Indie', 'RPG']"
+431710,"['Adventure', 'Indie']"
+775940,"['Indie', 'Strategy']"
+364420,"['Action', 'Adventure', 'Indie', 'RPG']"
+611790,"['Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+924070,"['Action', 'Adventure', 'Indie', 'RPG']"
+1432320,"['Action', 'Simulation']"
+1665500,"['Adventure', 'Casual', 'Indie']"
+956450,"['Adventure', 'Indie', 'RPG', 'Strategy']"
+1497440,"['Adventure', 'Indie']"
+312560,"['Action', 'RPG']"
+828740,"['Adventure', 'Indie']"
+1890950,"['Action', 'Indie']"
+781480,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+346830,['RPG']
+814530,"['Indie', 'Strategy']"
+288880,"['Action', 'Adventure', 'Indie']"
+2738490,"['Indie', 'Strategy']"
+1190970,"['Casual', 'Indie', 'Simulation']"
+655790,"['Action', 'Indie', 'Simulation']"
+552160,"['Casual', 'Indie', 'Strategy']"
+1226640,"['Casual', 'Indie', 'Simulation']"
+350640,"['Action', 'Adventure']"
+2060590,"['Casual', 'Indie']"
+3126150,"['Action', 'Adventure', 'Casual', 'Indie']"
+610360,"['Casual', 'Indie']"
+3123410,"['Action', 'Adventure', 'RPG']"
+3059070,"['Action', 'Indie']"
+24480,"['RPG', 'Strategy']"
+1773890,"['Adventure', 'Casual', 'Indie']"
+1516080,"['Adventure', 'RPG']"
+2140510,"['Action', 'Casual', 'RPG', 'Strategy']"
+2976870,"['Casual', 'Indie', 'RPG', 'Simulation']"
+489600,"['Indie', 'Simulation']"
+829590,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+839930,"['Casual', 'Indie', 'Simulation']"
+1590730,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+222160,"['Adventure', 'Indie']"
+854570,"['Adventure', 'Indie']"
+990630,"['Adventure', 'Indie']"
+302690,"['Adventure', 'Indie']"
+2556990,"['Action', 'Adventure']"
+387340,"['Action', 'RPG']"
+1027820,"['Action', 'Adventure', 'Indie', 'Simulation']"
+284830,"['Adventure', 'Casual']"
+398100,"['Casual', 'Indie']"
+1648610,"['Action', 'Adventure', 'Indie']"
+464060,"['Action', 'Indie']"
+286000,"['Action', 'Casual', 'Indie', 'Strategy']"
+486510,['Action']
+487700,"['Action', 'Adventure', 'Indie']"
+1573090,"['Action', 'Indie']"
+265890,"['Casual', 'Indie', 'Strategy']"
+455120,"['Action', 'Adventure', 'Indie']"
+1116230,"['Action', 'Adventure', 'Indie']"
+777390,"['Indie', 'Simulation']"
+1918520,"['Casual', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+3672720,"['Action', 'Adventure', 'Casual', 'Indie', 'Simulation']"
+1033420,"['Action', 'Casual', 'Simulation']"
+1036700,"['Action', 'Adventure', 'Indie']"
+20900,"['Action', 'RPG']"
+1849900,['Casual']
+1403020,"['Indie', 'Simulation', 'Strategy']"
+1886070,"['Action', 'Adventure', 'Indie']"
+7800,['Action']
+1129190,"['Casual', 'Indie']"
+1054490,"['Indie', 'Strategy']"
+1347030,"['Adventure', 'Indie']"
+553850,['Action']
+2717080,"['Casual', 'Indie', 'Strategy']"
+501990,['Adventure']
+201830,['Adventure']
+335070,"['Action', 'Casual', 'Indie', 'Simulation']"
+1273790,['Strategy']
+232970,"['Action', 'Casual', 'Indie']"
+200710,"['Action', 'Adventure', 'Indie', 'RPG']"
+2000950,['Action']
+1564560,['Casual']
+319510,"['Indie', 'Simulation']"
+1092660,"['Adventure', 'Indie']"
+407330,"['Adventure', 'Indie', 'RPG']"
+286160,"['Casual', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+1966900,"['Action', 'Adventure', 'Casual', 'Indie', 'Strategy']"
+518790,"['Adventure', 'Simulation']"
+617660,"['Adventure', 'Indie']"
+2383200,"['Action', 'Adventure', 'RPG']"
+265210,"['Indie', 'Simulation']"
+874260,"['Adventure', 'Indie', 'RPG']"
+408410,"['Action', 'Indie', 'Strategy']"
+3176060,"['Adventure', 'Indie']"
+2013730,"['Casual', 'Indie', 'Simulation']"
+225420,"['Simulation', 'Strategy']"
+516110,"['Adventure', 'Casual', 'Indie']"
+58520,['Strategy']
+1619570,"['Indie', 'Strategy']"
+1243850,"['Adventure', 'Indie']"
+1004750,['Simulation']
+996380,"['Indie', 'Simulation', 'Strategy']"
+338060,['Casual']
+1461600,"['Action', 'Indie']"
+219150,"['Action', 'Indie']"
+1496790,"['Action', 'Adventure', 'RPG']"
+1677310,['RPG']
+1874490,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+2456740,"['Adventure', 'Casual', 'Simulation']"
+1215180,"['Adventure', 'Indie', 'Simulation']"
+604330,"['Adventure', 'Casual', 'Indie']"
+577230,"['Indie', 'Simulation', 'Strategy']"
+1077520,"['Adventure', 'Indie', 'Simulation']"
+246940,"['Indie', 'Strategy']"
+380670,"['Action', 'Casual', 'Indie', 'Simulation', 'Strategy']"
+780210,"['Indie', 'Simulation']"
+3020,['Action']
+348240,"['Action', 'Casual', 'Indie']"
+623880,"['Action', 'Simulation']"
+220,['Action']
+238870,"['Action', 'Strategy']"
+206440,"['Adventure', 'Indie', 'RPG']"
+898720,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+939990,"['Indie', 'Simulation', 'Strategy']"
+1621140,"['Adventure', 'Casual', 'Indie']"
+295250,"['Adventure', 'Indie']"
+318130,"['Indie', 'RPG']"
+285740,"['Casual', 'Indie', 'Simulation']"
+39510,"['Action', 'RPG']"
+1259980,['Simulation']
+668210,"['Action', 'Adventure', 'Casual', 'Indie']"
+215630,"['Action', 'Adventure', 'RPG']"
+1425760,"['Action', 'Indie']"
+1148490,"['Indie', 'Simulation', 'Strategy']"
+339580,"['Adventure', 'Indie', 'RPG', 'Strategy']"
+292140,['RPG']
+32400,['Action']
+1289310,"['Adventure', 'Indie']"
+2757490,"['Action', 'Adventure', 'Casual', 'Indie']"
+1113560,"['Action', 'Adventure', 'RPG']"
+550340,"['Action', 'Indie']"
+761830,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+1025960,"['Adventure', 'Casual']"
+3260,"['Adventure', 'Casual']"
+501300,"['Adventure', 'Indie']"
+2865580,['Casual']
+966320,['Indie']
+2021880,['Strategy']
+567670,"['Action', 'Indie']"
+1148480,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+1519490,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+858760,"['Casual', 'Indie']"
+854940,"['Indie', 'RPG']"
+609320,"['Action', 'Adventure', 'Indie']"
+776340,"['Casual', 'Indie', 'Simulation']"
+466300,"['Adventure', 'RPG']"
+1062960,"['Action', 'Adventure', 'Indie', 'Simulation']"
+232790,"['Adventure', 'Casual', 'Indie']"
+939510,"['Action', 'Indie']"
+208650,"['Action', 'Adventure']"
+1082710,"['Action', 'Adventure', 'Indie', 'RPG']"
+35700,"['Action', 'Adventure', 'Indie']"
+420560,"['Action', 'Simulation']"
+321410,"['Simulation', 'Strategy']"
+1494560,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+302610,"['Action', 'Indie']"
+434000,"['Adventure', 'Casual', 'Indie']"
+3188550,"['Indie', 'RPG', 'Simulation', 'Strategy']"
+549860,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+1147550,"['Adventure', 'Indie', 'Simulation']"
+2928520,"['Casual', 'Indie', 'Simulation']"
+769970,"['Adventure', 'Indie']"
+2907190,"['Adventure', 'Indie', 'Simulation']"
+1253710,"['Indie', 'Simulation', 'Strategy']"
+204240,"['Adventure', 'Casual', 'Indie', 'Strategy']"
+1846380,['Action']
+2403290,['Adventure']
+919360,"['Action', 'Adventure', 'Indie', 'RPG', 'Strategy']"
+2826800,"['Adventure', 'Indie']"
+1848270,"['Indie', 'RPG', 'Simulation']"
+1064610,['Indie']
+413150,"['Indie', 'RPG', 'Simulation']"
+1619750,"['RPG', 'Simulation', 'Strategy']"
+1881420,['Strategy']
+1264280,['Strategy']
+2072660,"['Action', 'Indie']"
+438430,['Simulation']
+2131650,['Action']
+777770,['Strategy']
+961490,['Action']
+1881200,"['Indie', 'Simulation']"
+684050,['Casual']
+445110,"['Action', 'Adventure', 'Casual', 'Indie']"
+1715730,"['Action', 'Indie']"
+2759810,"['Indie', 'Simulation']"
+457760,['Action']
+1079800,"['Action', 'Indie']"
+1097150,"['Action', 'Casual', 'Indie']"
+490920,['Simulation']
+1005460,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+1145340,"['Indie', 'Simulation', 'Strategy']"
+2274620,"['Casual', 'RPG', 'Simulation']"
+1238080,"['Action', 'Adventure']"
+1086010,['Indie']
+1196080,"['Indie', 'Simulation']"
+973090,['Simulation']
+1658040,"['Indie', 'RPG', 'Simulation']"
+1219480,"['Action', 'Adventure', 'Casual']"
+1266840,"['Action', 'Adventure', 'Indie']"
+754040,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+2090760,"['Action', 'Indie', 'Strategy']"
+500,['Action']
+785790,"['Action', 'Adventure', 'Casual', 'Indie', 'Simulation']"
+1101140,"['Indie', 'Simulation']"
+1060220,"['RPG', 'Strategy']"
+221100,"['Action', 'Adventure']"
+809440,"['Indie', 'Strategy']"
+1664200,"['Action', 'Indie']"
+252670,"['Adventure', 'Casual', 'Indie']"
+274290,"['Adventure', 'Indie']"
+1455120,"['Casual', 'Indie', 'Simulation']"
+200170,['Strategy']
+318020,"['Indie', 'Strategy']"
+1069530,"['Adventure', 'Indie']"
+303610,['Action']
+788100,"['Action', 'Adventure', 'Indie', 'RPG']"
+2616140,"['Action', 'Casual', 'Simulation']"
+1492070,"['Action', 'Adventure', 'Indie']"
+214770,"['Action', 'Adventure', 'Indie']"
+390730,"['Action', 'Indie']"
+579950,['Adventure']
+261180,"['Action', 'Indie']"
+427470,"['Indie', 'Simulation', 'Strategy']"
+364930,['Casual']
+219760,['RPG']
+686900,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+3179730,"['Indie', 'Simulation', 'Strategy']"
+2101130,"['Adventure', 'Casual', 'Indie']"
+203770,"['RPG', 'Simulation', 'Strategy']"
+394760,"['Action', 'Indie', 'RPG']"
+491950,"['Adventure', 'Indie', 'Simulation']"
+2160360,['Action']
+1579880,"['Action', 'RPG', 'Strategy']"
+493720,"['Adventure', 'Casual', 'Indie']"
+1482750,"['Action', 'Indie', 'Simulation']"
+1973580,['Adventure']
+409720,"['Action', 'RPG']"
+2114740,"['Action', 'Adventure', 'Indie']"
+2455640,['RPG']
+1859280,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+1720850,['Indie']
+3164500,"['Action', 'Indie', 'Simulation', 'Strategy']"
+3103780,"['Adventure', 'Indie', 'RPG', 'Simulation']"
+255390,['Adventure']
+741510,"['Action', 'Indie']"
+899440,['Action']
+1622350,"['Adventure', 'Indie']"
+337000,"['Action', 'RPG']"
+2742830,"['Indie', 'Strategy']"
+244070,"['Casual', 'Strategy']"
+1104330,"['Indie', 'Simulation', 'Strategy']"
+392280,"['Adventure', 'Indie']"
+31830,['Adventure']
+673450,"['Action', 'Adventure', 'Casual', 'Indie']"
+273570,['Action']
+269030,"['Indie', 'RPG']"
+1315320,"['Adventure', 'RPG', 'Strategy']"
+658570,['Simulation']
+783170,"['Action', 'Indie', 'RPG']"
+604490,"['Adventure', 'Casual', 'Indie']"
+1059980,"['Action', 'Casual', 'Indie', 'RPG', 'Strategy']"
+758480,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+987720,"['Action', 'RPG']"
+2634890,['Action']
+711750,['Simulation']
+1924780,"['Action', 'Adventure', 'Indie', 'RPG']"
+2377970,"['Casual', 'Indie']"
+508980,['Action']
+1324130,"['Simulation', 'Strategy']"
+871980,['RPG']
+3025290,"['Action', 'Adventure', 'Indie']"
+1462810,['Simulation']
+219740,"['Adventure', 'Indie', 'Simulation']"
+603530,"['Action', 'Indie']"
+6830,['Strategy']
+1508680,"['Casual', 'RPG', 'Simulation', 'Strategy']"
+2104890,"['Adventure', 'Simulation']"
+846870,"['Adventure', 'Indie']"
+1792250,"['Action', 'Adventure']"
+687800,['RPG']
+1287840,"['RPG', 'Strategy']"
+506500,"['Action', 'Casual', 'Indie']"
+606710,"['Action', 'Adventure', 'RPG']"
+1314630,['Casual']
+1250,['Action']
+598780,['Action']
+789660,"['Casual', 'Simulation', 'Strategy']"
+1174180,"['Action', 'Adventure']"
+2529820,"['Action', 'Indie', 'RPG']"
+1699480,"['Action', 'Adventure', 'Indie']"
+22670,['Action']
+2113850,"['Casual', 'Indie', 'Simulation']"
+814000,"['Action', 'Adventure', 'Casual', 'RPG']"
+301190,"['Action', 'Casual', 'Indie']"
+534380,"['Action', 'Adventure', 'RPG']"
+286690,['Action']
+3373660,"['Adventure', 'RPG']"
+70600,['Strategy']
+333250,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG']"
+334040,['Action']
+1295500,['Strategy']
+366260,['Action']
+2124120,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+1098340,"['Casual', 'Indie']"
+2501600,"['Casual', 'Indie', 'Strategy']"
+1221250,"['Adventure', 'Indie']"
+751820,"['Action', 'Adventure']"
+1333470,"['Action', 'Indie']"
+1412850,"['Action', 'Adventure', 'Casual', 'Indie', 'Simulation', 'Strategy']"
+2276980,"['Action', 'Indie', 'Simulation', 'Strategy']"
+1609160,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+842810,"['Adventure', 'Indie', 'RPG']"
+336130,"['Adventure', 'Indie', 'RPG']"
+307340,['Action']
+506610,"['Action', 'Indie', 'Simulation']"
+1601280,"['Indie', 'RPG']"
+1608040,"['Indie', 'Strategy']"
+402750,"['Indie', 'Simulation']"
+1742930,"['Adventure', 'Indie']"
+1920490,"['Action', 'Adventure', 'RPG']"
+1135260,"['Action', 'Adventure', 'Indie', 'RPG', 'Simulation']"
+1430220,"['Action', 'Adventure']"
+1324530,"['Action', 'Adventure']"
+1750570,"['Adventure', 'Indie']"
+1924480,"['Adventure', 'Casual', 'Indie']"
+871990,['Action']
+1543080,"['Casual', 'Strategy']"
+803050,"['Indie', 'Simulation', 'Strategy']"
+883360,"['Adventure', 'Casual', 'Indie', 'Simulation']"
+237930,"['Action', 'Indie', 'RPG']"
+1141550,"['Action', 'Adventure', 'Casual', 'Indie', 'Simulation']"
+551730,['Action']
+1178400,"['Simulation', 'Strategy']"
+2898270,"['Casual', 'Simulation']"
+32510,"['Action', 'Adventure']"
+2082350,"['Action', 'Adventure', 'Indie', 'Strategy']"
+247000,"['Indie', 'RPG', 'Strategy']"
+317100,"['Action', 'Adventure', 'Indie']"
+2073470,['Simulation']
+1004270,"['Adventure', 'Casual', 'Indie', 'RPG', 'Simulation']"
+1018020,['Action']
+1080750,"['Adventure', 'Indie']"
+108600,"['Indie', 'RPG', 'Simulation']"
+1916310,"['Action', 'Indie']"
+235800,['Indie']
+457320,"['Action', 'Indie']"
+1681840,"['Adventure', 'Indie', 'RPG', 'Strategy']"
+1259420,"['Action', 'Adventure']"
+31280,['Casual']
+1182310,['Adventure']
+1334040,"['Action', 'Adventure', 'Indie']"
+1668510,['RPG']
+1779200,"['Casual', 'Indie', 'Simulation']"
+591380,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+583930,['Casual']
+3094010,"['Adventure', 'Casual']"
+33680,['Indie']
+368390,"['Adventure', 'Casual', 'Indie']"
+499620,"['Action', 'Adventure', 'Casual', 'Simulation']"
+2701660,['RPG']
+2498570,"['Casual', 'Indie', 'RPG']"
+3310,['Casual']
+2124780,['Indie']
+307780,['Action']
+576810,"['Action', 'Indie']"
+1896390,"['Action', 'Casual', 'Strategy']"
+2671970,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+317510,"['Action', 'Casual']"
+844660,"['Casual', 'Indie']"
+1070860,"['Adventure', 'Casual', 'Indie', 'RPG']"
+1129570,"['Simulation', 'Strategy']"
+433850,"['Action', 'Adventure']"
+25000,"['Action', 'Indie']"
+1435010,['RPG']
+227000,"['Adventure', 'Indie']"
+310510,"['Action', 'Adventure', 'Indie', 'RPG', 'Strategy']"
+376730,"['Action', 'Indie']"
+447780,['Adventure']
+1578650,"['Adventure', 'Indie', 'RPG']"
+95400,"['Action', 'Adventure', 'Indie']"
+402180,"['Casual', 'Indie']"
+638650,['RPG']
+736260,['Indie']
+1771360,"['Adventure', 'Casual', 'Indie', 'RPG']"
+965680,"['Action', 'Casual', 'Indie']"
+1097620,"['Action', 'Indie', 'Simulation']"
+115320,"['Action', 'Adventure']"
+723390,['Action']
+1813170,['Indie']
+329130,"['Action', 'Indie', 'Strategy']"
+986040,"['Action', 'Adventure', 'Indie', 'RPG']"
+2052410,['Adventure']
+1709880,"['Adventure', 'Indie']"
+692100,"['Adventure', 'Indie']"
+660160,"['Simulation', 'Strategy']"
+347160,"['Action', 'Indie']"
+1418160,"['Adventure', 'Casual', 'Indie', 'Strategy']"
+1766100,"['Action', 'Adventure']"
+1135810,"['Indie', 'Strategy']"
+357190,['Action']
+439340,"['Indie', 'Simulation', 'Strategy']"
+879160,['Action']
+1037130,"['Action', 'Indie']"
+698780,"['Casual', 'Indie']"
+3710,['Action']
+564530,"['Simulation', 'Strategy']"
+1968730,"['Action', 'Casual', 'Indie', 'RPG']"
+2134320,"['Adventure', 'Indie']"
+640050,"['Action', 'Adventure', 'Indie']"
+2343600,"['Casual', 'Indie', 'RPG', 'Strategy']"
+1742610,['Strategy']
+432010,"['Casual', 'Indie', 'RPG', 'Simulation']"
+830820,"['Action', 'Indie']"
+3030720,"['Action', 'Adventure', 'RPG']"
+498310,['RPG']
+1418020,"['Action', 'Adventure', 'Casual', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+12710,['RPG']
+1494260,"['Action', 'Adventure', 'Indie', 'RPG', 'Strategy']"
+369420,"['Adventure', 'Casual']"
+552080,"['Action', 'Indie', 'Simulation']"
+492500,"['Action', 'Adventure', 'Indie', 'RPG']"
+1191900,"['Casual', 'Indie']"
+2782610,"['Action', 'Indie', 'RPG']"
+1689870,"['Adventure', 'Casual']"
+2134770,"['Simulation', 'Strategy']"
+385400,"['Action', 'Casual', 'Indie', 'Simulation']"
+359320,"['Action', 'Adventure', 'RPG', 'Simulation', 'Strategy']"
+562860,"['Action', 'Indie']"
+355680,['Strategy']
+2658450,['Action']
+1358710,"['Action', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+1755180,"['Indie', 'Simulation']"
+944010,['Strategy']
+1164850,"['Casual', 'Indie', 'Simulation']"
+268990,"['Action', 'Indie']"
+262940,['Adventure']
+738530,['Action']
+685240,"['Casual', 'Indie', 'Simulation']"
+2338140,"['Action', 'Casual', 'RPG', 'Strategy']"
+921570,['RPG']
+1167140,"['Adventure', 'Indie', 'RPG', 'Simulation', 'Strategy']"
+269190,"['Action', 'Adventure', 'Indie', 'RPG', 'Strategy']"
+207610,['Adventure']
+359050,"['Action', 'Indie', 'Simulation']"
+4870,['Strategy']
+331160,['Adventure']
+359220,['Simulation']
+1201270,"['Adventure', 'Indie']"
+351160,"['Casual', 'Indie', 'Simulation']"
+383460,"['Adventure', 'Indie']"
+580720,['Simulation']
+1266820,"['Indie', 'RPG', 'Strategy']"
+1668290,"['Indie', 'RPG', 'Strategy']"
+841190,"['Casual', 'Indie', 'Simulation', 'Strategy']"
+1015790,"['Indie', 'RPG']"
+363420,"['Action', 'Indie']"
+3267900,"['Casual', 'Simulation', 'Strategy']"
+1832040,"['Action', 'Adventure', 'RPG']"
+258970,"['Action', 'Adventure', 'RPG']"
+1081510,"['Adventure', 'Indie']"
+466240,"['Action', 'Indie']"
+977630,"['Adventure', 'Indie', 'Simulation']"
+16710,"['Action', 'Adventure']"
+386180,"['Action', 'Adventure']"
+394690,"['Action', 'Adventure', 'Casual', 'Indie']"
+2015620,"['Action', 'Indie']"
+977810,['Indie']
+466740,"['Action', 'Adventure', 'Indie']"
+1297330,"['Action', 'Adventure', 'Indie']"
+578850,"['Action', 'Indie']"
+1942010,"['Action', 'Indie']"
+458580,"['Action', 'Adventure', 'Indie']"
+1034910,['Action']
+869880,"['Adventure', 'Casual', 'Indie']"
+447020,['Simulation']
+466130,"['Action', 'Adventure', 'Indie']"
+676820,"['Adventure', 'Casual', 'Indie']"
+9420,['Strategy']
+936180,['RPG']
+1037560,"['Indie', 'Simulation']"
+1287920,['Strategy']
+2383990,"['Action', 'Adventure']"
+1889740,"['Adventure', 'Casual', 'Indie', 'Strategy']"
+418180,"['Action', 'Indie', 'RPG']"
+1047440,['Simulation']
+2621150,"['Action', 'Casual', 'Indie', 'RPG']"
+699330,"['Adventure', 'Indie', 'RPG', 'Strategy']"
+699170,"['Indie', 'RPG', 'Strategy']"
+2878960,['Simulation']
+808910,['Action']
